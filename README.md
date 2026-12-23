@@ -40,13 +40,13 @@ Because daily step distributions are right-skewed, two-sided Mann-Whitney U test
 ## Visual Analysis
 
 ### 1. Daily Step Distributions & Travel Outliers Across Life Stages
-![Life Stages and Travel Outliers](figures/fig1_periods_and_trips.png)
+![Life Stages and Travel Outliers](fig1_periods_and_trips.png)
 
 ### 2. International Travel Destinations vs. Routine Baseline
-![International Trips Comparison](figures/fig2_international_trips.png)
+![International Trips Comparison](fig2_international_trips.png)
 
 ### 3. Weekday vs. Weekend Activity Profiles
-![Weekday vs Weekend](figures/fig3_weekday_vs_weekend.png)
+![Weekday vs Weekend](fig3_weekday_vs_weekend.png)
 
 ### 4. Unsupervised Change Point Detection (PELT Algorithm)
 Applying the PELT algorithm (`ruptures`, RBF kernel) on the 30-day rolling mean without providing any calendar labels automatically detected key structural regime shifts matching real-world events:
@@ -55,8 +55,7 @@ Applying the PELT algorithm (`ruptures`, RBF kernel) on the 30-day rolling mean 
 - **`2023-06-13` & `2023-11-15`:** Transition from high school graduation into university life.
 - **`2025-07-27` & `2026-07-02`:** Summer regime shifts driven by extended international travel (Liverpool, Amsterdam, Greece).
 
-![Change Point Detection](figures/fig4_change_points.png)
-
+![Change Point Detection](fig4_change_points.png)
 ---
 
 ## Methodology & Repository Structure
