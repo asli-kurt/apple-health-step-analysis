@@ -1,0 +1,9 @@
+Detailed_Period,Number_of_Days,Mean_Steps,Median_Steps,Standard_Deviation
+0_Before_HS,69,5944.7,4987.0,4754.7
+1_HS_PreCOVID,196,6951.2,7483.5,3246.9
+2_COVID_Online_Period,530,5373.6,5382.5,3492.1
+3_HS_InPerson,542,9026.1,9072.5,3093.6
+3_HS_Summer,92,9524.2,9568.0,3661.5
+4_Transition_Summer,122,9427.4,9322.5,3420.6
+5_Uni_Summer,366,7925.0,7422.0,4420.5
+5_Uni_Term,791,6735.9,6357.0,3530.5
